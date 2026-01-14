@@ -8,8 +8,6 @@
 
 ## 🖼️ Visão Geral do Dashboard
 
-![Capa do Dashboard](./assets/capa_dashboard.png)
-
 Este projeto tem como objetivo analisar a eficiência da **execução orçamentária pública**, permitindo a comparação entre os valores **Empenhados** (reservados) e **Pagos** (efetivados). A solução permite visões detalhadas por Órgão, Função, Programa e evolução temporal.
 
 ### 🎯 Problema de Negócio
@@ -31,7 +29,6 @@ A solução foi construída em duas camadas principais:
 ```text
 /
 ├── /sql                  # Scripts de criação do DW e ETL
-│   └── script_projeto_modulo01.sql
+│   └── sql_analise_orcamentaria.sql
 ├── /powerbi              # Arquivo do relatório (.pbix)
-├── /assets               # Imagens e documentação visual
 └── README.md             # Documentação do projeto
